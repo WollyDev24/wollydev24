@@ -1,6 +1,6 @@
 {
- "key": "b5349f51",
- "stars": 67,
+ "key": "8ba5d6f6",
+ "stars": 69,
  "contributions": 589,
  "repos": 29,
  "followers": 27,
@@ -150,7 +150,7 @@
    "url": "https://github.com/WollyDev24/YouShade",
    "text": "KWGT Widgets inspired by Material 3 Expressive",
    "fork": false,
-   "stars": 24,
+   "stars": 25,
    "language": "Kotlin",
    "topics": []
   },
@@ -197,7 +197,7 @@
    "url": "https://github.com/WollyDev24/YouShade",
    "text": "KWGT Widgets inspired by Material 3 Expressive",
    "fork": false,
-   "stars": 24,
+   "stars": 25,
    "language": "Kotlin",
    "topics": []
   },
@@ -224,21 +224,21 @@
    "topics": []
   },
   {
+   "name": "LiquidTikTok",
+   "url": "https://github.com/WollyDev24/LiquidTikTok",
+   "text": "Bring Liquid Glass to tiktok!",
+   "fork": false,
+   "stars": 6,
+   "language": "Kotlin",
+   "topics": []
+  },
+  {
    "name": "Vertex",
    "url": "https://github.com/WollyDev24/Vertex",
    "text": "A KSU/Magisk/APatch Module to Optimize your Samsung daily!",
    "fork": false,
    "stars": 6,
    "language": "HTML",
-   "topics": []
-  },
-  {
-   "name": "LiquidTikTok",
-   "url": "https://github.com/WollyDev24/LiquidTikTok",
-   "text": "Bring Liquid Glass to tiktok!",
-   "fork": false,
-   "stars": 5,
-   "language": "Kotlin",
    "topics": []
   },
   {
