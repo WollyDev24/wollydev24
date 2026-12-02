@@ -1,9 +1,9 @@
 {
- "key": "5e2c3b13",
- "stars": 69,
+ "key": "254ebed4",
+ "stars": 70,
  "contributions": 589,
  "repos": 29,
- "followers": 27,
+ "followers": 28,
  "languages": [
   [
    "Smali",
@@ -123,9 +123,13 @@
    {
     "c": 0,
     "day": 1,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 2,
     "today": true
    },
-   null,
    null,
    null,
    null
@@ -228,21 +232,21 @@
    "topics": []
   },
   {
+   "name": "Vertex",
+   "url": "https://github.com/WollyDev24/Vertex",
+   "text": "A KSU/Magisk/APatch Module to Optimize your Samsung daily!",
+   "fork": false,
+   "stars": 7,
+   "language": "HTML",
+   "topics": []
+  },
+  {
    "name": "LiquidTikTok",
    "url": "https://github.com/WollyDev24/LiquidTikTok",
    "text": "Bring Liquid Glass to tiktok!",
    "fork": false,
    "stars": 6,
    "language": "Kotlin",
-   "topics": []
-  },
-  {
-   "name": "Vertex",
-   "url": "https://github.com/WollyDev24/Vertex",
-   "text": "A KSU/Magisk/APatch Module to Optimize your Samsung daily!",
-   "fork": false,
-   "stars": 6,
-   "language": "HTML",
    "topics": []
   },
   {
