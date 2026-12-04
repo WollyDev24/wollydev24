@@ -1,6 +1,6 @@
 {
- "key": "557ef285",
- "stars": 71,
+ "key": "ac6e103",
+ "stars": 72,
  "contributions": 591,
  "repos": 30,
  "followers": 28,
@@ -133,14 +133,18 @@
    {
     "c": 0,
     "day": 3,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 4,
     "today": true
    },
-   null,
    null
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 0,
   "longest": 7
  },
  "pins": [
@@ -249,7 +253,7 @@
    "url": "https://github.com/WollyDev24/LiquidTikTok",
    "text": "Bring Liquid Glass to tiktok!",
    "fork": false,
-   "stars": 6,
+   "stars": 7,
    "language": "Kotlin",
    "topics": []
   },
