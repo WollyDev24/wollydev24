@@ -1,8 +1,8 @@
 {
- "key": "e81990c3",
- "stars": 72,
- "contributions": 592,
- "repos": 30,
+ "key": "2f3fe8fe",
+ "stars": 73,
+ "contributions": 601,
+ "repos": 32,
  "followers": 28,
  "languages": [
   [
@@ -10,28 +10,28 @@
    310893306
   ],
   [
+   "C",
+   3422955
+  ],
+  [
    "Kotlin",
    1436071
   ],
   [
+   "Python",
+   1140254
+  ],
+  [
    "JavaScript",
-   786091
+   817203
+  ],
+  [
+   "C++",
+   526331
   ],
   [
    "HTML",
-   398425
-  ],
-  [
-   "Python",
-   216131
-  ],
-  [
-   "CSS",
-   83908
-  ],
-  [
-   "Go",
-   10005
+   452834
   ]
  ],
  "days": [
@@ -111,7 +111,7 @@
   ],
   [
    {
-    "c": 1,
+    "c": 10,
     "day": 6,
     "today": true
    },
@@ -272,6 +272,15 @@
    ]
   },
   {
+   "name": "ztOS",
+   "url": "https://github.com/WollyDev24/ztOS",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "C",
+   "topics": []
+  },
+  {
    "name": "YouShadeBot",
    "url": "https://github.com/WollyDev24/YouShadeBot",
    "text": "Management Bot for YouShade",
@@ -305,6 +314,15 @@
    "fork": false,
    "stars": 1,
    "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "ztOS-dreamlte",
+   "url": "https://github.com/WollyDev24/ztOS-dreamlte",
+   "text": "ztOS: a phone OS with the ztMETRO shell (Windows Phone 8.1 look and motion) on Arch Linux ARM; Galaxy S8+ port, SDK and installer",
+   "fork": true,
+   "stars": 0,
+   "language": "C",
    "topics": []
   },
   {
