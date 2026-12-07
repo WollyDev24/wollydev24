@@ -1,7 +1,7 @@
 {
- "key": "2f3fe8fe",
+ "key": "cee351cb",
  "stars": 73,
- "contributions": 601,
+ "contributions": 592,
  "repos": 32,
  "followers": 28,
  "languages": [
@@ -11,7 +11,7 @@
   ],
   [
    "C",
-   3422955
+   3425942
   ],
   [
    "Kotlin",
@@ -113,9 +113,13 @@
    {
     "c": 10,
     "day": 6,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 7,
     "today": true
    },
-   null,
    null,
    null,
    null,
