@@ -1,7 +1,7 @@
 {
- "key": "6e310d8",
+ "key": "17e261c9",
  "stars": 72,
- "contributions": 610,
+ "contributions": 624,
  "repos": 32,
  "followers": 28,
  "languages": [
@@ -11,7 +11,7 @@
   ],
   [
    "C",
-   3455090
+   3462671
   ],
   [
    "Kotlin",
@@ -19,7 +19,7 @@
   ],
   [
    "Python",
-   1141481
+   1145230
   ],
   [
    "JavaScript",
@@ -116,11 +116,15 @@
     "today": false
    },
    {
-    "c": 18,
+    "c": 32,
     "day": 7,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 8,
     "today": true
    },
-   null,
    null,
    null,
    null,
