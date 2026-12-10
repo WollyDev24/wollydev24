@@ -1,6 +1,6 @@
 {
- "key": "5a1e6326",
- "stars": 72,
+ "key": "16e49d84",
+ "stars": 73,
  "contributions": 624,
  "repos": 32,
  "followers": 28,
@@ -128,9 +128,13 @@
    {
     "c": 0,
     "day": 9,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 10,
     "today": true
    },
-   null,
    null,
    null
   ]
@@ -263,6 +267,15 @@
    ]
   },
   {
+   "name": "ztOS",
+   "url": "https://github.com/WollyDev24/ztOS",
+   "text": "",
+   "fork": false,
+   "stars": 2,
+   "language": "C",
+   "topics": []
+  },
+  {
    "name": "MemoryEnhanced",
    "url": "https://github.com/WollyDev24/MemoryEnhanced",
    "text": "Samsung's Memory app Patched to work with Custom API's and Support more features",
@@ -282,15 +295,6 @@
     "python",
     "useless"
    ]
-  },
-  {
-   "name": "ztOS",
-   "url": "https://github.com/WollyDev24/ztOS",
-   "text": "",
-   "fork": false,
-   "stars": 1,
-   "language": "C",
-   "topics": []
   },
   {
    "name": "YouShadeBot",
