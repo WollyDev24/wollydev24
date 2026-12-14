@@ -1,5 +1,5 @@
 {
- "key": "9a480a3",
+ "key": "19c76f32",
  "stars": 75,
  "contributions": 640,
  "repos": 32,
@@ -113,9 +113,13 @@
    {
     "c": 0,
     "day": 13,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 14,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -124,10 +128,19 @@
   ]
  ],
  "streak": {
-  "current": 2,
+  "current": 0,
   "longest": 7
  },
  "pins": [
+  {
+   "name": "ztOS",
+   "url": "https://github.com/WollyDev24/ztOS",
+   "text": "ztOS ported to dreamlte | on-demand apps",
+   "fork": false,
+   "stars": 2,
+   "language": "C",
+   "topics": []
+  },
   {
    "name": "Astra",
    "url": "https://github.com/WollyDev24/Astra",
@@ -166,15 +179,6 @@
    "fork": false,
    "stars": 1,
    "language": "HTML",
-   "topics": []
-  },
-  {
-   "name": "SpeedTest",
-   "url": "https://github.com/WollyDev24/SpeedTest",
-   "text": "Minimal CLI Speedtest using Go and no external dependencies",
-   "fork": false,
-   "stars": 1,
-   "language": "Go",
    "topics": []
   },
   {
@@ -253,7 +257,7 @@
   {
    "name": "ztOS",
    "url": "https://github.com/WollyDev24/ztOS",
-   "text": "",
+   "text": "ztOS ported to dreamlte | on-demand apps",
    "fork": false,
    "stars": 2,
    "language": "C",
