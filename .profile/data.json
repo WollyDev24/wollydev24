@@ -1,7 +1,7 @@
 {
- "key": "477b947c",
+ "key": "63aec76c",
  "stars": 78,
- "contributions": 652,
+ "contributions": 656,
  "repos": 33,
  "followers": 29,
  "languages": [
@@ -14,12 +14,12 @@
    4066874
   ],
   [
-   "Kotlin",
-   1635489
+   "Python",
+   1942024
   ],
   [
-   "Python",
-   1594838
+   "Kotlin",
+   1635489
   ],
   [
    "JavaScript",
@@ -27,7 +27,7 @@
   ],
   [
    "HTML",
-   549466
+   549448
   ],
   [
    "C++",
@@ -136,7 +136,7 @@
     "today": false
    },
    {
-    "c": 8,
+    "c": 12,
     "day": 18,
     "today": true
    },
