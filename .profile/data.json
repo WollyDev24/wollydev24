@@ -1,8 +1,8 @@
 {
- "key": "df6cd125",
- "stars": 79,
- "contributions": 661,
- "repos": 33,
+ "key": "5f16db13",
+ "stars": 80,
+ "contributions": 671,
+ "repos": 34,
  "followers": 29,
  "languages": [
   [
@@ -15,7 +15,7 @@
   ],
   [
    "Python",
-   1953527
+   2005600
   ],
   [
    "Kotlin",
@@ -141,7 +141,7 @@
     "today": false
    },
    {
-    "c": 3,
+    "c": 13,
     "day": 19,
     "today": true
    }
@@ -303,6 +303,15 @@
     "python",
     "useless"
    ]
+  },
+  {
+   "name": "AmazonEchoStuff",
+   "url": "https://github.com/WollyDev24/AmazonEchoStuff",
+   "text": "Cool stuff for Amazon Echo :p Tested on an Echo Dot 2nd Gen",
+   "fork": false,
+   "stars": 1,
+   "language": "Go",
+   "topics": []
   },
   {
    "name": "YouShadeBot",
