@@ -1,6 +1,6 @@
 {
- "key": "c7fb5877",
- "stars": 78,
+ "key": "df6cd125",
+ "stars": 79,
  "contributions": 661,
  "repos": 33,
  "followers": 29,
@@ -244,21 +244,21 @@
    ]
   },
   {
+   "name": "LiquidTikTok",
+   "url": "https://github.com/WollyDev24/LiquidTikTok",
+   "text": "Bring Liquid Glass to tiktok!",
+   "fork": false,
+   "stars": 9,
+   "language": "Kotlin",
+   "topics": []
+  },
+  {
    "name": "Vertex",
    "url": "https://github.com/WollyDev24/Vertex",
    "text": "A KSU/Magisk/APatch Module to Optimize your Samsung daily!",
    "fork": false,
    "stars": 9,
    "language": "HTML",
-   "topics": []
-  },
-  {
-   "name": "LiquidTikTok",
-   "url": "https://github.com/WollyDev24/LiquidTikTok",
-   "text": "Bring Liquid Glass to tiktok!",
-   "fork": false,
-   "stars": 8,
-   "language": "Kotlin",
    "topics": []
   },
   {
