@@ -1,7 +1,7 @@
 {
- "key": "1a7bb98f",
+ "key": "f583222d",
  "stars": 81,
- "contributions": 673,
+ "contributions": 672,
  "repos": 34,
  "followers": 29,
  "languages": [
@@ -113,9 +113,13 @@
    {
     "c": 2,
     "day": 20,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 21,
     "today": true
    },
-   null,
    null,
    null,
    null,
