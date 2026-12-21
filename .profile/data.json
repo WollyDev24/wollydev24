@@ -1,6 +1,6 @@
 {
- "key": "f583222d",
- "stars": 81,
+ "key": "7a6f151f",
+ "stars": 82,
  "contributions": 672,
  "repos": 34,
  "followers": 29,
@@ -255,6 +255,15 @@
    ]
   },
   {
+   "name": "AmazonEchoStuff",
+   "url": "https://github.com/WollyDev24/AmazonEchoStuff",
+   "text": "Cool stuff for Amazon Echo :p Tested on an Echo Dot 2nd Gen",
+   "fork": false,
+   "stars": 2,
+   "language": "Go",
+   "topics": []
+  },
+  {
    "name": "ztOS",
    "url": "https://github.com/WollyDev24/ztOS",
    "text": "ztOS ported to dreamlte | on-demand apps",
@@ -283,15 +292,6 @@
     "python",
     "useless"
    ]
-  },
-  {
-   "name": "AmazonEchoStuff",
-   "url": "https://github.com/WollyDev24/AmazonEchoStuff",
-   "text": "Cool stuff for Amazon Echo :p Tested on an Echo Dot 2nd Gen",
-   "fork": false,
-   "stars": 1,
-   "language": "Go",
-   "topics": []
   },
   {
    "name": "YouShadeBot",
