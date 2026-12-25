@@ -1,5 +1,5 @@
 {
- "key": "36040962",
+ "key": "df83a2e2",
  "stars": 82,
  "contributions": 675,
  "repos": 34,
@@ -133,14 +133,18 @@
    {
     "c": 0,
     "day": 24,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 25,
     "today": true
    },
-   null,
    null
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 0,
   "longest": 7
  },
  "pins": [
