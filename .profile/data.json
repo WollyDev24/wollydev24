@@ -1,5 +1,5 @@
 {
- "key": "df83a2e2",
+ "key": "a6f5e004",
  "stars": 82,
  "contributions": 675,
  "repos": 34,
@@ -249,9 +249,9 @@
    ]
   },
   {
-   "name": "LiquidTikTok",
-   "url": "https://github.com/WollyDev24/LiquidTikTok",
-   "text": "Bring Liquid Glass to tiktok!",
+   "name": "Lume",
+   "url": "https://github.com/WollyDev24/Lume",
+   "text": "A comprehensive mod for TikTok, fully Open Source!",
    "fork": false,
    "stars": 9,
    "language": "Kotlin",
