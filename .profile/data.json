@@ -1,6 +1,6 @@
 {
- "key": "8cb7e4a7",
- "stars": 85,
+ "key": "2b88beaf",
+ "stars": 84,
  "contributions": 688,
  "repos": 35,
  "followers": 30,
@@ -263,15 +263,6 @@
    ]
   },
   {
-   "name": "ServerOverview",
-   "url": "https://github.com/WollyDev24/ServerOverview",
-   "text": "Native Android & Wear OS Linux server management app with Material 3 Expressive UI and embedded userspace Tailscale (tsnet) + SSH/SFTP",
-   "fork": false,
-   "stars": 2,
-   "language": "Kotlin",
-   "topics": []
-  },
-  {
    "name": "AmazonEchoStuff",
    "url": "https://github.com/WollyDev24/AmazonEchoStuff",
    "text": "Cool stuff for Amazon Echo :p Tested on an Echo Dot 2nd Gen",
@@ -309,6 +300,15 @@
     "python",
     "useless"
    ]
+  },
+  {
+   "name": "ServerOverview",
+   "url": "https://github.com/WollyDev24/ServerOverview",
+   "text": "Native Android & Wear OS Linux server management app with Material 3 Expressive UI and embedded userspace Tailscale (tsnet) + SSH/SFTP",
+   "fork": false,
+   "stars": 1,
+   "language": "Kotlin",
+   "topics": []
   },
   {
    "name": "YouShadeBot",
